@@ -83,7 +83,7 @@ esim-tool --help
 > `esim-tool <command>` is equivalent to `python3 main.py <command>`. The latter runs the same CLI from the project root.
 
 ## Usage
-![esim-tool commands](docs/figures/esim_tool_syntax.png)
+![esim-tool commands](docs/figures/esim_tool_syntax.svg)
 | Command | Description |
 |---|---|
 | `esim-tool list` | Show every tool with its installed version, target version and status |
