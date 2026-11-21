@@ -20,9 +20,9 @@
 
 | **Dependency Check** | **Available Tools Listing** |
 |:---:|:---:|
-| <img src="docs/figures/ngspice-deps.png" width="400" alt="ngspice-deps"> | <img src="docs/figures/available-tools-list.png" width="400" alt="CLI List"> |
-| **CLI Dependency Verification** | **CLI Tool Help Menu** |
-| <img src="docs/figures/CheckDepsCLI.png" width="400" alt="CLI Deps"> | <img src="docs/figures/CLI.png" width="400" alt="CLI Help"> |
+| <img src="docs/figures/NgspiceDeps.png" width="400" alt="Ngspice Dependencies"> | <img src="docs/figures/AvailableToolsList.png" width="400" alt="Available Tools List"> |
+| **Windows CLI** | **CLI Tool Help Menu** |
+| <img src="docs/figures/WindowsCLI.png" width="400" alt="Windows CLI"> | <img src="docs/figures/CLI.png" width="400" alt="CLI Help"> |
 | **Dockerfile Generation** | **Docker Build Process** |
 | <img src="docs/figures/DockerFileGenerate.png" width="400" alt="Docker File Generate"> | <img src="docs/figures/DockerBuild.png" width="400" alt="Docker Build"> |
 
