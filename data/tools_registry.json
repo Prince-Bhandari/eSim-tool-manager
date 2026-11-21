@@ -1,0 +1,101 @@
+{
+  "tools": [
+    {
+      "name": "ngspice",
+      "display_name": "Ngspice",
+      "version": "45.2",
+      "description": "Mixed-level/signal circuit simulator",
+      "category": "analog and mixed-signal simulator",
+      "platforms": {
+        "linux": {
+          "package_manager": "apt",
+          "package_name": "ngspice",
+          "fallback_url": null
+        },
+        "windows": {
+          "package_manager": null,
+          "package_name": "ngspice",
+          "fallback_url": "https://github.com/ngspice/ngspice/archive/refs/heads/master.zip"
+        },
+        "darwin": {
+          "package_manager": "homebrew",
+          "package_name": "ngspice",
+          "fallback_url": null
+        }
+      },
+      "dependencies": [
+        "libxaw7-dev",
+        "libx11-dev",
+        "libreadline-dev"
+      ],
+      "min_dep_versions": {
+        "libxaw7-dev": "2:1.0.13",
+        "libx11-dev": "2:1.7.0",
+        "libreadline-dev": "8.0"
+      },
+      "verify_command": "ngspice --version"
+    },
+    {
+      "name": "kicad",
+      "display_name": "KiCad",
+      "version": "9.0.8",
+      "description": "PCB design software suite",
+      "category": "pcb",
+      "platforms": {
+        "linux": {
+          "package_manager": "apt",
+          "package_name": "kicad",
+          "fallback_url": null
+        },
+        "windows": {
+          "package_manager": "chocolatey",
+          "package_name": "kicad",
+          "fallback_url": null
+        },
+        "darwin": {
+          "package_manager": "homebrew",
+          "package_name": "kicad",
+          "fallback_url": null
+        }
+      },
+      "dependencies": [
+        "python3"
+      ],
+      "min_dep_versions": {
+        "python3": "3.8.0"
+      },
+      "verify_command": "kicad-cli --version"
+    },
+    {
+      "name": "verilator",
+      "display_name": "Verilator",
+      "version": "5.032",
+      "description": "Fast Verilog/SystemVerilog simulator",
+      "category": "digital simulator",
+      "platforms": {
+        "linux": {
+          "package_manager": "apt",
+          "package_name": "verilator",
+          "fallback_url": null
+        },
+        "windows": {
+          "package_manager": null,
+          "package_name": null,
+          "fallback_url": null
+        },
+        "darwin": {
+          "package_manager": "homebrew",
+          "package_name": "verilator",
+          "fallback_url": null
+        }
+      },
+      "dependencies": [
+        "g++"
+      ],
+      "min_dep_versions": {
+        "g++": "9.0.0"
+      },
+      "verify_command": "verilator --version"
+    }
+  ]
+}
