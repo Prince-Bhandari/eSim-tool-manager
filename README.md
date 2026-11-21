@@ -18,14 +18,15 @@
 
 ### 📸 Interface Previews
 
-| **Dependency Check** | **Available Tools Listing** |
+| **Windows Dependency Check** | **Available Tools Listing** |
 |:---:|:---:|
-| <img src="docs/figures/NgspiceDeps.png" width="400" alt="Ngspice Dependencies"> | <img src="docs/figures/AvailableToolsList.png" width="400" alt="Available Tools List"> |
+| <img src="docs/figures/WindowsDepsCheck.png" width="400" alt="Dependencies check on Windows"> | <img src="docs/figures/AvailableToolsList.png" width="400" alt="Available Tools List"> |
 | **Windows CLI** | **CLI Tool Help Menu** |
-| <img src="docs/figures/WindowsCLI.png" width="400" alt="Windows CLI"> | <img src="docs/figures/CLI.png" width="400" alt="CLI Help"> |
-| **Dockerfile Generation** | **Docker Build Process** |
-| <img src="docs/figures/DockerFileGenerate.png" width="400" alt="Docker File Generate"> | <img src="docs/figures/DockerBuild.png" width="400" alt="Docker Build"> |
-
+| <img src="docs/figures/WindowsCLI.png" width="400" alt="Windows CLI"> | <img src="docs/figures/LinuxCLI.png" width="400" alt="CLI Help"> |
+| **Dockerfile Generation** | **Image** |
+| <img src="docs/figures/DockerFileGenerate.png" width="400" alt="Docker File Generate"> | <img src="docs/figures/image.png" width="400" alt="Generate"> |
+| **Linux Dependency Check** | **Image** |
+| <img src="docs/figures/NgspiceDeps.png" width="400" alt="Ngspice Dependencies"> | <img src="docs/figures/image.png" width="400" alt="image"> |
 </div>
 
 
@@ -90,7 +91,7 @@ esim-tool --help
 > Installing tools needs permission: run `sudo -v` first on Linux, or use an Administrator PowerShell on Windows.
 
 ## Usage
-![esim-tool commands](docs/figures/esim_tool_syntax.svg)
+![esim-tool commands](docs/figures/ESimToolSyntax.svg)
 | Command | Description |
 |---|---|
 | `esim-tool list` | Show every tool with its installed version, target version and status |
@@ -125,7 +126,8 @@ esim-tool logs --tail 20
 ```bash
 pytest tests/ -v
 ```
-![Tests](/docs/figures/tests.png)
+![Windows Tests](/docs/figures/WindowsTests.png)
+![Linux Tests](/docs/figures/LinuxTests.png)
 
 The tests mock subprocess and package-manager calls, so they install nothing and need no sudo. They cover version resolution and parsing, install and skip logic, verification, dependency version comparison (including Debian version suffixes) and update checks.
 

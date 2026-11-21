@@ -145,8 +145,6 @@ installed and runs correctly; the report is informational in that case.
 - **Tested:** Ubuntu with apt (install, verify, list, update check, dependency check, logs).
 - **Written but untested:** Homebrew (macOS) and Chocolatey (Windows) install paths, the Windows PATH update, and the direct-download installer.
 - **Package managers cannot pin versions.** apt installs whatever version the distribution ships. The registry version is therefore a target, and an installed version at or above it counts as satisfied. Exact pinning works only on the direct-download path.
-- **Windows dependency checks are a placeholder.** They currently report every dependency as satisfied. Real Windows checking is future work.
-- **OpenModelica has no package in Ubuntu's default repositories.** Its Linux entry has no install method, so the manager fails cleanly with a clear message rather than attempting an install. A third-party apt repository would be required.
 - **Archive extraction.** `tarfile.extractall` is used on downloaded archives. For untrusted sources this should use the `filter="data"` option available in recent Python versions.
 
 ## 8. Testing
