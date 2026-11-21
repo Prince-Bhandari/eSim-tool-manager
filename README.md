@@ -46,41 +46,48 @@ This project successfully implements most of the requirements and the optional f
 > See [docs/DESIGN.md](docs/DESIGN.md) for the architecture, module breakdown and design decisions.
 
 > **Tested on:** Ubuntu (apt) and Windows. MacOS code paths exist but have not been run on those systems.
-
 ## Requirements
 
 - Python 3.10 or newer
 - Git
-- Linux with `apt` and `sudo` rights or Windows with `Chocolatey`
+- **Linux:** `apt` and `sudo` access
+- **Windows:** [Chocolatey](https://chocolatey.org/install), and an Administrator PowerShell for installing tools
 
 ## Setup
 
+**1. Get the code**
 ```bash
-# Clone the repository
 git clone https://github.com/Prince-Bhandari/eSim-tool-manager.git
-cd eSim-tool-manager/
+cd eSim-tool-manager
+```
 
-# Create virtual environment
-python3 -m venv venv  
+**2. Create and activate a virtual environment**
 
-# Activate on Linux:  
-source venv/bin/activate 
+Linux / macOS:
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
 
-# Activate on Windows:  
-venv\Scripts\activate
+Windows (PowerShell):
+```powershell
+python -m venv venv
+venv\Scripts\Activate.ps1
+```
+> If PowerShell says "running scripts is disabled", run
+> `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` and activate again.
 
-# Install dependencies
+**3. Install and check**
+```bash
 pip install -r requirements.txt
-
-# Install the tool manager in editable mode
 pip install -e .
-
-# Verify installation
 esim-tool --help
 ```
 
-> If `esim-tool` is not found, run `python3 main.py --help`.  
-> `esim-tool <command>` is equivalent to `python3 main.py <command>`. The latter runs the same CLI from the project root.
+> If `esim-tool` is not found, run `python3 main.py --help` instead (`python main.py --help` on Windows).
+> `python3 main.py <command>` runs the same CLI as `esim-tool <command>`.
+>
+> Installing tools needs permission: run `sudo -v` first on Linux, or use an Administrator PowerShell on Windows.
 
 ## Usage
 ![esim-tool commands](docs/figures/esim_tool_syntax.svg)
