@@ -130,6 +130,8 @@ pytest tests/ -v
 
 The tests mock subprocess and package-manager calls, so they install nothing and need no sudo. They cover version resolution and parsing, install and skip logic, verification, dependency checks (including Debian version suffixes and Windows tools), update checks and Dockerfile generation.
 
+## See [docs/DESIGN.md](docs/DESIGN.md) for the architecture, module breakdown and design decisions.
+
 ## Author
 
 Prince Bhandari  

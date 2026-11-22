@@ -1,6 +1,6 @@
 # eSim Automated Tool Manager: Design Document
 
-Author: Prince Bhandari
+Author: Prince Bhandari  
 Task: eSim Semester Long Internship, Autumn 2026, Submission Task 5
 
 ## 1. Purpose and scope
