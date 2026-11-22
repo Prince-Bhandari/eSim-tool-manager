@@ -35,6 +35,12 @@ def install_tool(tool_name: str, registry: dict, version: str = None, force: boo
     pm = detect_package_manager()
     use_pm = bool(pm and platform_config.get("package_manager") == pm
                   and platform_config.get("package_name"))
+    
+    if not use_pm and not platform_config.get("fallback_url"):
+        wanted = platform_config.get("package_manager")
+        reason = f"{wanted} was not found" if wanted else "no install method is defined"
+        logger.error(f"Cannot install {tool_name} on {system}: {reason}.")
+        return False
 
     deps = check_dependencies(tool_name, registry)
     missing_deps = [d for d, s in deps.items() if s["status"] != "ok"]

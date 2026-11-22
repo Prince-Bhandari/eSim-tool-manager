@@ -91,7 +91,7 @@ Each tool is one JSON object:
 - `platforms` maps the OS (`linux`, `windows`, `darwin`) to its install method, with an optional direct download URL as a fallback.
 - `dependencies` and `min_dep_versions` feed the dependency checker.
 - `verify_command` is used both to confirm an installation and to read the installed version.
-
+- A platform entry may define its own verify_command when the default opens a GUI; Windows uses ngspice_con for this reason.
 ## 5. Component interaction
 
 ### Install flow (`esim-tool install <tool>`)

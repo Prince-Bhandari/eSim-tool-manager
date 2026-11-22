@@ -23,8 +23,8 @@
 | <img src="docs/figures/WindowsDepsCheck.png" width="400" alt="Dependencies check on Windows"> | <img src="docs/figures/AvailableToolsList.png" width="400" alt="Available Tools List"> |
 | **Windows CLI** | **CLI Tool Help Menu** |
 | <img src="docs/figures/WindowsCLI.png" width="400" alt="Windows CLI"> | <img src="docs/figures/LinuxCLI.png" width="400" alt="CLI Help"> |
-| **Dockerfile Generation** | **Image** |
-| <img src="docs/figures/DockerFileGenerate.png" width="400" alt="Docker File Generate"> | <img src="docs/figures/image.png" width="400" alt="Generate"> |
+| **Dockerfile Generation** | **No Verilator on Windows** |
+| <img src="docs/figures/DockerFileGenerate.png" width="400" alt="Docker File Generate"> | <img src="docs/figures/WindowsInstallVerilator.png" width="400" alt="Verilator on Windows"> |
 | **Linux Dependency Check** | **Image** |
 | <img src="docs/figures/NgspiceDeps.png" width="400" alt="Ngspice Dependencies"> | <img src="docs/figures/image.png" width="400" alt="image"> |
 </div>

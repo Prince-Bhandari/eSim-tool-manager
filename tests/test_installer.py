@@ -67,3 +67,12 @@ def test_platform_verify_command_overrides_default(sample_tool_registry):
         assert _get_verify_command(tool) == "ngspice_con --version"
     with patch("platform.system", return_value="Linux"):
         assert _get_verify_command(tool) == "ngspice --version"
+
+@patch("tool_manager.installer.check_dependencies")
+@patch("tool_manager.installer.detect_package_manager", return_value=None)
+def test_install_fails_clearly_when_no_method(mock_pm, mock_deps, sample_tool_registry):
+    tool = sample_tool_registry["tools"][0]
+    tool["platforms"]["linux"] = {"package_manager": None, "package_name": None, "fallback_url": None}
+    with patch("platform.system", return_value="Linux"):
+        assert install_tool("ngspice", sample_tool_registry) is False
+    mock_deps.assert_not_called()
