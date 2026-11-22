@@ -10,7 +10,8 @@
 [![DockerFile](https://img.shields.io/badge/DockerFile-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](Dockerfile)
 [![CLI](https://img.shields.io/badge/CLI-Typer%20%2B%20Rich-F59E0B?style=for-the-badge&logo=gnubash&logoColor=white)](https://typer.tiangolo.com/)
 
-> A command-line tool that installs, version-checks, updates and audits the external tools used with [eSim](https://esim.fossee.in/) (Ngspice, KiCad, Verilator) on Linux and Windows.
+> A command-line tool that installs, version-checks, updates and audits the external tools used with [eSim](https://esim.fossee.in/) (Ngspice, KiCad, Verilator) on Linux and Windows.  
+## Demo video : https://youtu.be/U9nJ30l7RLE
 
 </div>
 
