@@ -105,6 +105,13 @@ def _resolve_version(tool: dict, requested_version: str | None) -> str:
         logger.warning(f"Requested version {requested_version} differs from registry default {tool['version']}")
     return requested_version
 
+def _get_verify_command(tool_entry: dict) -> str | None:
+    """Returns the platform-specific verify command if the registry defines one,
+    otherwise the tool-level verify command."""
+    system = platform.system().lower()
+    platform_cmd = tool_entry.get("platforms", {}).get(system, {}).get("verify_command")
+    return platform_cmd or tool_entry.get("verify_command")
+    
 def _install_via_url(tool_name: str, url: str, system: str, tool_entry: dict = None, progress_callback=None, cancel_event=None) -> bool:
     """Downloads and extracts tool from URL."""
     tmp_dir = None
@@ -215,7 +222,7 @@ def verify_installation(tool_name: str, registry: dict) -> tuple[bool, str]:
     if not tool_entry:
         return False, "Tool not found in registry."
         
-    verify_cmd = tool_entry.get("verify_command")
+    verify_cmd = _get_verify_command(tool_entry)
     if not verify_cmd:
         return True, "No verify command specified for tool."
         
@@ -236,7 +243,7 @@ def get_installed_version(tool_name: str, registry: dict) -> str | None:
     if not tool_entry:
         return None
         
-    verify_cmd = tool_entry.get("verify_command")
+    verify_cmd = _get_verify_command(tool_entry)
     if not verify_cmd:
         return None
         

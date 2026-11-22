@@ -13,9 +13,10 @@
           "fallback_url": null
         },
         "windows": {
-          "package_manager": null,
+          "package_manager": "chocolatey",
           "package_name": "ngspice",
-          "fallback_url": "https://github.com/ngspice/ngspice/archive/refs/heads/master.zip"
+          "fallback_url": "https://github.com/ngspice/ngspice/archive/refs/heads/master.zip",
+          "verify_command": "ngspice_con --version"
         },
         "darwin": {
           "package_manager": "homebrew",
