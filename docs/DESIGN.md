@@ -127,10 +127,10 @@ All tool knowledge lives in `data/tools_registry.json`. Adding a tool means addi
   "version": "45.2",
   "category": "analog and mixed-signal simulator",
   "platforms": {
-    "linux":   {"package_manager": "apt", "package_name": "ngspice", "fallback_url": null},
-    "windows": {"package_manager": "chocolatey", "package_name": "ngspice", "fallback_url": null,
+    "linux":   {"package_manager": "apt", "package_name": "ngspice", "fallback_url": "https://sourceforge.net/projects/ngspice/files/ng-spice-rework/45.2/ngspice-45.2.tar.gz/download"},
+    "windows": {"package_manager": "chocolatey", "package_name": "ngspice", "fallback_url": "https://sourceforge.net/projects/ngspice/files/ng-spice-rework/45.2/ngspice-45.2_64.7z/download",
                 "verify_command": "ngspice_con --version"},
-    "darwin":  {"package_manager": "homebrew", "package_name": "ngspice", "fallback_url": null}
+    "darwin":  {"package_manager": "homebrew", "package_name": "ngspice", "fallback_url": "https://sourceforge.net/projects/ngspice/files/ng-spice-rework/45.2/ngspice-45.2.tar.gz/download"}
   },
   "dependencies": ["libxaw7-dev", "libx11-dev", "libreadline-dev"],
   "min_dep_versions": {"libx11-dev": "2:1.7.0"},
